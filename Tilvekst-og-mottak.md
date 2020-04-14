@@ -9,7 +9,7 @@ Definisjoner for dette dokumentet:
 
 Note that items that are obtained or are already possessed by the museum for the purpose of handling, loan to military departments, destructive research or demonstration are separate from the permanent collections and should not therefore be registered in PRIMUS. If a record of this material is required then it should be registered in SAP.
 
-# Generelt regelverk om mottak av gave, testamentsgave og innkjøp til samlingene
+### Generelt regelverk om mottak av gave, testamentsgave og innkjøp til samlingene
 
 Samlingsansvarlig for den aktuelle samling er saksbehandler når gjenstander eller samlinger tilbys som gave eller for salg. Samlingsansvarlig må følge godkjenningsprotokollen. [Lenke]
 
